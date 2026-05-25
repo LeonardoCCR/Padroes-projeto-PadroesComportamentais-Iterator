@@ -1,0 +1,3 @@
+interface Cardapio {
+    IteratorPratos createIterator();
+}
